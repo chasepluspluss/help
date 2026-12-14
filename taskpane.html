@@ -1,5 +1,39 @@
 <!DOCTYPE html>
 <html>
-<head><meta charset="utf-8"/><title>Help</title></head>
-<body></body>
+  <head>
+    <meta charset="utf-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Help</title>
+  <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+  <style>
+      html,body{margin:0;height:100%;font-family:"Segoe UI",sans-serif;font-size:13px;color:#222;}
+      body{display:flex;flex-direction:column;}
+      #bar{display:flex;align-items:center;gap:8px;padding:8px 10px;border-bottom:1px solid #eee;}
+      #dot{width:10px;height:10px;border-radius:50%;background:#8a8f98;flex:0 0 auto;}
+      #status{flex:1 1 auto;color:#444;}
+      button{border:none;border-radius:6px;cursor:pointer;font-weight:700;}
+      #arm{background:#4b3bd6;color:#fff;width:26px;height:26px;font-size:15px;}
+      #close{background:#eceef2;color:#555;width:24px;height:24px;font-size:15px;line-height:1;}
+      #catcher{flex:1 1 auto;outline:none;caret-color:transparent;color:transparent;
+                          user-select:none;padding:0;overflow:hidden;}
+      #hint{padding:10px;color:#888;border-top:1px solid #eee;}
+      #hint b{color:#4b3bd6;}
+    </style>
+  </head>
+  <body>
+      <div id="bar">
+            <span id="dot"></span>span>
+            <span id="status">Starting...</span>span>
+            <button id="arm" title="Arm (allow one Ctrl+V)">?</button>button>
+            <button id="close" title="Close">&#215;</button>button>
+      </div>div>
+      <div id="catcher" contenteditable="true" spellcheck="false"></div>div>
+      <div id="hint">Paste a screenshot with <b>Ctrl&nbsp;+&nbsp;V</b> (once). The answer goes to the end of your document.</div>div>
+    <script src="taskpane.js"></script>
+  </body>
+</html></b>
+  </body>
+  </style></title>
+  </head>
 </html>
