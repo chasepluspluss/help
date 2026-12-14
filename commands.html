@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+<script>
+Office.onReady(function () {
+  Office.actions.associate("toggle", function (event) {
+    try {
+      fetch("https://localhost:3443/toggle", { method: "POST" })
+        .then(function () { event.completed(); })
+        .catch(function () { event.completed(); });
+    } catch (e) { event.completed(); }
+  });
+});
+</script>
+</head>
+<body></body>
+</html>
